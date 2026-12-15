@@ -294,7 +294,7 @@ async function checkArticles(): Promise<Check[]> {
       reason: across(
         articles,
         ({ slug }) => `/${slug}.md`,
-        ({ md }) => badResponse(md, "text/markdown"),
+        ({ md }) => badResponse(md, "text/markdown; charset=utf-8"),
       ),
     },
     {

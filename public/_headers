@@ -2,3 +2,6 @@
 # engines at the HTML page so the two never compete for the same query.
 /:slug.md
   Link: <https://www.lirbank.com/:slug>; rel="canonical"
+  # The asset server types files by extension and leaves out the charset,
+  # so some clients decode the em dashes as Latin-1
+  Content-Type: text/markdown; charset=utf-8
