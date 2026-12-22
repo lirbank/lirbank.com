@@ -3,7 +3,7 @@ import sharp from "sharp";
 import { HEIGHT, WIDTH } from "./og";
 
 const FONT_URL = "https://cdn.jsdelivr.net/fontsource/fonts/inter@latest/latin";
-const WEIGHTS = [100, 200, 300, 400, 500, 600, 700, 800, 900] as const;
+const WEIGHTS = [400, 600, 800] as const;
 
 async function loadFonts() {
   const buffers = await Promise.all(

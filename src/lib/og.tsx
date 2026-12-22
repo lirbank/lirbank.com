@@ -1,12 +1,7 @@
-/** @jsxRuntime automatic */
-/** @jsxImportSource satori/jsx */
-
-import icon from "../../public/brand/icon.svg?raw";
+import logoSrc from "../../public/brand/icon.svg?inline";
 
 export const WIDTH = 1200;
 export const HEIGHT = 630;
-
-const logoSrc = `data:image/svg+xml;base64,${btoa(icon)}`;
 
 const colors = {
   stone50: "rgb(250, 250, 249)",
@@ -42,7 +37,6 @@ export function createHomepageMarkup(
     >
       <div
         style={{
-          width: WIDTH,
           height: 16,
           backgroundColor: colors.cyan700,
           flexShrink: 0,
@@ -117,7 +111,6 @@ export function createSimplePageMarkup(title: string, description: string) {
       <div
         style={{
           width: 24,
-          height: HEIGHT,
           backgroundColor: colors.cyan700,
           flexShrink: 0,
         }}
@@ -191,7 +184,6 @@ export function createArticleMarkup(title: string, description: string) {
       <div
         style={{
           width: 24,
-          height: HEIGHT,
           backgroundColor: colors.cyan700,
           flexShrink: 0,
         }}
@@ -236,7 +228,6 @@ function Footer({ name }: { name: string }) {
     <div
       style={{
         display: "flex",
-        width: "100%",
         justifyContent: "space-between",
         alignItems: "center",
       }}

@@ -11,7 +11,7 @@ export const GET: APIRoute = async () => {
   );
   const png = await renderToPng(markup);
 
-  return new Response(new Uint8Array(png), {
+  return new Response(png, {
     headers: { "Content-Type": "image/png" },
   });
 };
